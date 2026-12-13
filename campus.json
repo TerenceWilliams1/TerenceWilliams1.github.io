@@ -494,15 +494,16 @@
     "Events": "https://www.muw.edu/calendar",
     "News": "https://www.muw.edu/category/news/",
     "Sports": "https://www.owlsathletics.com",
-    "Student": "https://www.muw.edu",
+    "Student": "https://www.muw.edu/online/student/",
     "Emergency": "https://www.muw.edu/police",
     "edu": "https://www.muw.edu",
     "Bookstore": "https://muw.bncollege.com/",
-    "Facebook": "https://www.muw.edu",
-    "Instagram": "https://www.muw.edu",
-    "Tiktok": "https://www.muw.edu",
-    "Campus": "https://gradwayapp.github.io/main/icons/icon-512.png",
-    "Buildings": "Whitfield Hall\nPoindexter Hall\nCallaway Hall\nMcDevitt Hall\nFant Memorial Library\nHogarth Student Center\nStark Recreation Center"
+    "Facebook": "https://www.facebook.com/muwedu",
+    "Instagram": "https://instagram.com/muwedu",
+    "Tiktok": "",
+    "Campus": "https://www.university-grounds.com/uploads/1/3/5/0/135081149/pylon-3.jpg",
+    "Buildings": "Whitfield Hall\nPoindexter Hall\nCallaway Hall\nMcDevitt Hall\nFant Memorial Library\nHogarth Student Center\nStark Recreation Center",
+    "Initials": "MUW"
   },
   {
     "Name": "Northwest Mississippi Community College",
