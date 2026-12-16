@@ -2,6 +2,7 @@
   "Campuses": [
   {
     "Name": "Texas Southern University",
+    "City": "Houston, TX",
     "Theme": "6f253c",
     "Logo": "https://1000logos.net/wp-content/uploads/2021/07/Texas-Southern-Tigers-logo.png",
     "Center": "29.721063, -95.359301",
@@ -23,6 +24,7 @@
   },
   {
     "Name": "Mississippi State University",
+    "City": "Starkville, MS",
     "Theme": "5d1725",
     "Logo": "https://dejpknyizje2n.cloudfront.net/gallery/mississippi-state-bulldogs-ncaa-logo-sticker-ncaa13-5079-a74e3a.png",
     "Center": "33.454462, -88.790865",
@@ -44,6 +46,7 @@
   },
   {
     "Name": "University of Alabama",
+    "City": "Tuscaloosa, AL",
     "Theme": "9e1b32",
     "Logo": "https://seeklogo.com/images/A/alabama-crimson-tide-logo-CBD5086B7E-seeklogo.com.png",
     "Center": "33.210454, -87.541792",
@@ -65,6 +68,7 @@
   },
   {
     "Name": "The University of Arizona",
+    "City": "Tucson, AZ",
     "Theme": "ab0520",
     "Logo": "https://marcom.arizona.edu/sites/default/files/styles/az_card_image/public/2023-12/UA_vert_rgb-CARD.png",
     "Center": "32.231902, -110.952996",
@@ -86,6 +90,7 @@
   },
   {
     "Name": "Arkansas State University",
+    "City": "Jonesboro, AR",
     "Theme": "d02030",
     "Logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/36/Arkansas_State_Red_Wolves_logo.svg/800px-Arkansas_State_Red_Wolves_logo.svg.png",
     "Center": "35.843110, -90.675164",
@@ -107,6 +112,7 @@
   },
   {
     "Name": "Alabama A&M University",
+    "City": "Huntsville, AL",
     "Theme": "691a32",
     "Logo": "https://www.aamu.edu/about/administrative-offices/marketing-communication-advancement/marketing-public-relations/_images/interlock.small.web.png",
     "Center": "34.783626, -86.572249",
@@ -128,6 +134,7 @@
   },
   {
     "Name": "University of Mississippi",
+    "City": "Oxford, MS",
     "Theme": "13294b",
     "Logo": "https://static.wikia.nocookie.net/pennyspoetry/images/3/34/OleMissLogo.svg.png/revision/latest/scale-to-width-down/310?cb=20160829024345",
     "Center": "34.366242, -89.537707",
@@ -149,6 +156,7 @@
   },
   {
     "Name": "University of Southern Mississippi",
+    "City": "Hattiesburg, MS",
     "Theme": "ffc423",
     "Logo": "https://i.pinimg.com/originals/08/71/1d/08711d23bb4b3d5ebd5c21d7d9fd4051.png",
     "Center": "31.330403, -89.337720",
@@ -170,6 +178,7 @@
   },
   {
     "Name": "Alcorn State University",
+    "City": "Lorman, MS",
     "Theme": "44246c",
     "Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgZ9vsLqbNsePmoucXDY5Zlf1Kp0Tx60rJNWCUXNMJcsr5vdn1N-i_-3DqRzlOShQCjX0&usqp=CAU",
     "Center": "31.874636, -91.138386",
@@ -191,6 +200,7 @@
   },
   {
     "Name": "Auburn University",
+    "City": "Auburn, AL",
     "Theme": "f04b25",
     "Logo": "https://logos-world.net/wp-content/uploads/2022/11/Auburn-Tigers-Logo.png",
     "Center": "32.597423, -85.493845",
@@ -212,6 +222,7 @@
   },
   {
     "Name": "Jackson State University",
+    "City": "Jackson, MS",
     "Theme": "002147",
     "Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv9y0Qt45C7DG8dYSOOlnuWeXfmTJ3NQ7zqA&s",
     "Center": "32.296820, -90.206925",
@@ -233,6 +244,7 @@
   },
   {
     "Name": "University of Memphis",
+    "City": "Memphis, TN",
     "Theme": "0d3182",
     "Logo": "https://1000logos.net/wp-content/uploads/2022/02/Memphis-Tigers-Logo-1993.png",
     "Center": "35.118741, -89.937320",
@@ -254,6 +266,7 @@
   },
   {
     "Name": "Louisiana State University",
+    "City": "Baton Rouge, LA",
     "Theme": "4e1680",
     "Logo": "https://www.npbea.org/wp-content/uploads/2022/03/LSU-Logo-2007-2013.png",
     "Center": "30.413084, -91.179925",
@@ -275,6 +288,7 @@
   },
   {
     "Name": "University of Georgia",
+    "City": "Athens, GA",
     "Theme": "c20f2f",
     "Logo": "https://upload.wikimedia.org/wikipedia/commons/5/56/Georgia_Bulldogs_logo.png",
     "Center": "33.955377, -83.374335",
@@ -296,6 +310,7 @@
   },
   {
     "Name": "University of Arkansas",
+    "City": "Fayetteville, AR",
     "Theme": "a51e36",
     "Logo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Arkansas-Razorback-Logo-2001.png",
     "Center": "36.068250, -94.174764",
@@ -317,6 +332,7 @@
   },
   {
     "Name": "The University of Chicago",
+    "City": "Chicago, IL",
     "Theme": "8b0021",
     "Logo": "https://1000logos.net/wp-content/uploads/2022/07/University-of-Chicago-Seal.png",
     "Center": "41.791400, -87.600272",
@@ -338,6 +354,7 @@
   },
   {
     "Name": "Howard University",
+    "City": "Washington, DC",
     "Theme": "003a63",
     "Logo": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Howard_Bison_logo.svg/640px-Howard_Bison_logo.svg.png",
     "Center": "38.922647, -77.019404",
@@ -359,6 +376,7 @@
   },
   {
     "Name": "University of Missouri ",
+    "City": "Columbia, MO",
     "Theme": "f1b82d",
     "Logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2c/Missouri_Tigers_logo.svg/1200px-Missouri_Tigers_logo.svg.png",
     "Center": "38.9403219, -92.3276669",
@@ -380,6 +398,7 @@
   },
   {
     "Name": "Washington University in St. Louis",
+    "City": "St. Louis, MO",
     "Theme": "c0002e",
     "Logo": "https://marcomm.washu.edu/app/uploads/2024/02/Athletic_Bear_Head_Logo_RGB-1024x847.png",
     "Center": "38.648793, -90.310694",
@@ -401,6 +420,7 @@
   },
   {
     "Name": "Hampton University",
+    "City": "Hampton, VA",
     "Theme": "0060ab",
     "Logo": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Hampton_Pirates_logo.svg/1200px-Hampton_Pirates_logo.svg.png",
     "Center": "37.022836, -76.334436",
@@ -422,6 +442,7 @@
   },
   {
     "Name": "University of North Texas",
+    "City": "Denton, TX",
     "Theme": "00863c\n\n",
     "Logo": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/North_Texas_Mean_Green_logo.svg/1200px-North_Texas_Mean_Green_logo.svg.png",
     "Center": "33.207863, -97.152501",
@@ -443,6 +464,7 @@
   },
   {
     "Name": "Southern Illinois University Edwardsville",
+    "City": "Edwardsville, IL",
     "Theme": "e41e2f",
     "Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToXJu3bZpIPEJ5YJIUnBaW6ywa0ntEfPpZIA&s",
     "Center": "38.795272, -89.999455",
@@ -464,6 +486,7 @@
   },
   {
     "Name": "Lindenwood University",
+    "City": "St. Charles, MO",
     "Theme": "b5a36a",
     "Logo": "https://www.lindenwood.edu/files/resources/social-icons-athletics-leo-head.png",
     "Center": "38.785696, -90.502174",
@@ -485,6 +508,7 @@
   },
   {
     "Name": "Mississippi University for Women",
+    "City": "Columbus, MS",
     "Theme": "002f6c",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
     "Center": "33.4931, -88.4186",
@@ -507,6 +531,7 @@
   },
   {
     "Name": "Northwest Mississippi Community College",
+    "City": "Senatobia, MS",
     "Theme": "a6192e",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
     "Center": "34.6248, -89.9695",
@@ -529,6 +554,7 @@
   },
   {
     "Name": "Hinds Community College",
+    "City": "Raymond, MS",
     "Theme": "7a1e2e",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
     "Center": "32.2583, -90.4156",
@@ -550,6 +576,7 @@
   },
   {
     "Name": "Tougaloo College",
+    "City": "Tougaloo, MS",
     "Theme": "002a85",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
     "Center": "32.4029, -90.1607",
@@ -571,6 +598,7 @@
   },
   {
     "Name": "Tuskegee University",
+    "City": "Tuskegee, AL",
     "Theme": "a6192e",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
     "Center": "32.4301, -85.7075",
@@ -592,6 +620,7 @@
   },
   {
     "Name": "Florida A&M University",
+    "City": "Tallahassee, FL",
     "Theme": "046a38",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
     "Center": "30.4232, -84.2876",
@@ -614,6 +643,7 @@
   },
   {
     "Name": "Texas Woman's University",
+    "City": "Denton, TX",
     "Theme": "850928",
     "Logo": "",
     "Center": "33.226800, -97.127200",
@@ -635,6 +665,7 @@
   },
   {
     "Name": "Mississippi Valley State University",
+    "City": "Itta Bena, MS",
     "Theme": "046A38",
     "Logo": "",
     "Center": "33.513900, -90.341000",
@@ -657,6 +688,7 @@
   },
   {
     "Name": "University of North Carolina Greensboro",
+    "City": "Greensboro, NC",
     "Theme": "0F2044",
     "Logo": "",
     "Center": "36.068600, -79.809000",
@@ -680,6 +712,7 @@
   },
   {
     "Name": "Kennesaw State University",
+    "City": "Kennesaw, GA",
     "Theme": "FFC629",
     "Logo": "",
     "Center": "34.038200, -84.582700",
@@ -703,6 +736,7 @@
   },
   {
     "Name": "Texas Tech University",
+    "City": "Lubbock, TX",
     "Theme": "CC0000",
     "Logo": "",
     "Center": "33.584000, -101.878000",
@@ -726,6 +760,7 @@
   },
   {
     "Name": "East Carolina University",
+    "City": "Greenville, NC",
     "Theme": "592A8A",
     "Logo": "",
     "Center": "35.607500, -77.370000",
@@ -748,6 +783,7 @@
   },
   {
     "Name": "University of South Alabama",
+    "City": "Mobile, AL",
     "Theme": "00205B",
     "Logo": "",
     "Center": "30.696500, -88.178400",
@@ -771,6 +807,7 @@
   },
   {
     "Name": "Clark Atlanta University",
+    "City": "Atlanta, GA",
     "Theme": "C8102E",
     "Logo": "",
     "Center": "33.750830, -84.410280",
@@ -793,6 +830,7 @@
   },
   {
     "Name": "North Carolina A&T State University",
+    "City": "Greensboro, NC",
     "Theme": "004684",
     "Logo": "",
     "Center": "36.075352, -79.773628",
@@ -815,6 +853,7 @@
   },
   {
     "Name": "Fisk University",
+    "City": "Nashville, TN",
     "Theme": "1D3F8F",
     "Logo": "",
     "Center": "36.168800, -86.804700",
@@ -837,6 +876,7 @@
   },
   {
     "Name": "Grambling State University",
+    "City": "Grambling, LA",
     "Theme": "F0B323",
     "Logo": "",
     "Center": "32.525200, -92.715300",
@@ -859,6 +899,7 @@
   },
   {
     "Name": "Prairie View A&M University",
+    "City": "Prairie View, TX",
     "Theme": "4F2D7F",
     "Logo": "",
     "Center": "30.093300, -95.988000",
