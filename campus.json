@@ -2,6 +2,7 @@
   "Campuses": [
   {
     "Name": "Texas Southern University",
+    "HBCU": true,
     "City": "Houston, TX",
     "Theme": "6f253c",
     "Logo": "https://1000logos.net/wp-content/uploads/2021/07/Texas-Southern-Tigers-logo.png",
@@ -112,6 +113,7 @@
   },
   {
     "Name": "Alabama A&M University",
+    "HBCU": true,
     "City": "Huntsville, AL",
     "Theme": "691a32",
     "Logo": "https://www.aamu.edu/about/administrative-offices/marketing-communication-advancement/marketing-public-relations/_images/interlock.small.web.png",
@@ -178,6 +180,7 @@
   },
   {
     "Name": "Alcorn State University",
+    "HBCU": true,
     "City": "Lorman, MS",
     "Theme": "44246c",
     "Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgZ9vsLqbNsePmoucXDY5Zlf1Kp0Tx60rJNWCUXNMJcsr5vdn1N-i_-3DqRzlOShQCjX0&usqp=CAU",
@@ -222,6 +225,7 @@
   },
   {
     "Name": "Jackson State University",
+    "HBCU": true,
     "City": "Jackson, MS",
     "Theme": "002147",
     "Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv9y0Qt45C7DG8dYSOOlnuWeXfmTJ3NQ7zqA&s",
@@ -355,6 +359,7 @@
   },
   {
     "Name": "Howard University",
+    "HBCU": true,
     "City": "Washington, DC",
     "Theme": "003a63",
     "Logo": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Howard_Bison_logo.svg/640px-Howard_Bison_logo.svg.png",
@@ -421,6 +426,7 @@
   },
   {
     "Name": "Hampton University",
+    "HBCU": true,
     "City": "Hampton, VA",
     "Theme": "0060ab",
     "Logo": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Hampton_Pirates_logo.svg/1200px-Hampton_Pirates_logo.svg.png",
@@ -577,6 +583,7 @@
   },
   {
     "Name": "Tougaloo College",
+    "HBCU": true,
     "City": "Tougaloo, MS",
     "Theme": "002a85",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
@@ -599,6 +606,7 @@
   },
   {
     "Name": "Tuskegee University",
+    "HBCU": true,
     "City": "Tuskegee, AL",
     "Theme": "a6192e",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
@@ -621,6 +629,7 @@
   },
   {
     "Name": "Florida A&M University",
+    "HBCU": true,
     "City": "Tallahassee, FL",
     "Theme": "046a38",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
@@ -666,6 +675,7 @@
   },
   {
     "Name": "Mississippi Valley State University",
+    "HBCU": true,
     "City": "Itta Bena, MS",
     "Theme": "046A38",
     "Logo": "",
@@ -808,6 +818,7 @@
   },
   {
     "Name": "Clark Atlanta University",
+    "HBCU": true,
     "City": "Atlanta, GA",
     "Theme": "C8102E",
     "Logo": "",
@@ -831,6 +842,7 @@
   },
   {
     "Name": "North Carolina A&T State University",
+    "HBCU": true,
     "City": "Greensboro, NC",
     "Theme": "004684",
     "Logo": "",
@@ -854,6 +866,7 @@
   },
   {
     "Name": "Fisk University",
+    "HBCU": true,
     "City": "Nashville, TN",
     "Theme": "1D3F8F",
     "Logo": "",
@@ -877,6 +890,7 @@
   },
   {
     "Name": "Grambling State University",
+    "HBCU": true,
     "City": "Grambling, LA",
     "Theme": "F0B323",
     "Logo": "",
@@ -900,6 +914,7 @@
   },
   {
     "Name": "Prairie View A&M University",
+    "HBCU": true,
     "City": "Prairie View, TX",
     "Theme": "4F2D7F",
     "Logo": "",
@@ -1034,6 +1049,7 @@
   },
   {
     "Name": "Morehouse College",
+    "HBCU": true,
     "City": "Atlanta, GA",
     "Theme": "862633",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
@@ -1056,6 +1072,7 @@
   },
   {
     "Name": "Spelman College",
+    "HBCU": true,
     "City": "Atlanta, GA",
     "Theme": "0b4c9c",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
@@ -1078,6 +1095,7 @@
   },
   {
     "Name": "Southern University and A&M College",
+    "HBCU": true,
     "Initials": "SU",
     "City": "Baton Rouge, LA",
     "Theme": "0f5aa8",
@@ -1101,6 +1119,7 @@
   },
   {
     "Name": "Tennessee State University",
+    "HBCU": true,
     "City": "Nashville, TN",
     "Theme": "00539f",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
@@ -1123,6 +1142,7 @@
   },
   {
     "Name": "Morgan State University",
+    "HBCU": true,
     "City": "Baltimore, MD",
     "Theme": "1b3f8b",
     "Logo": "https://gradwayapp.github.io/main/icons/icon-512.png",
